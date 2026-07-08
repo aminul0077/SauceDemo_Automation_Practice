@@ -19,8 +19,8 @@ test('Add and Remove first 4 products to cart by index', async ({ page }) => {
   await productsPage.page.waitForTimeout(1500);
 
   // Remove products
-  for (let i = 0; i < numberOfProducts; i++) {
-    await productsPage.removeProductByIndex(i);
+  for (let j = 0; j < numberOfProducts; j++) {
+    await productsPage.removeProductByIndex(j);
   }
 
   // Logout after test
