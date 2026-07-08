@@ -16,6 +16,11 @@ export class ProductsPage {
     const product = this.productItems.nth(index);
     await product.locator('button').click();
   }
+
+  async removeProductByIndex(index: number) {
+    const product = this.productItems.nth(index);
+    await product.locator('button').click();
+  }
   
 
   async goToCart() {
